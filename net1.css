@@ -1,0 +1,257 @@
+body {
+  background-color: black;
+  width: 100%;
+  height: 100%;
+  overflow-x: hidden;
+}
+
+/* Overlay*/
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  z-index: 1;
+}
+
+
+.hero {
+  position: relative;
+  background-image: url('./projectimgs/netflix.jpg'); 
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  overflow: hidden;
+}
+
+
+.navbar-custom {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 3rem;
+}
+
+
+.logo {
+  font-size: 35px;
+  color: rgb(208, 7, 14);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+
+.nav-actions {
+  display: flex;
+  gap: 1rem;
+}
+
+
+.lang-btn {
+  background-color: rgba(43, 43, 44, 0.392) !important;
+  color: white;
+  border: 1px solid white;
+}
+
+
+.signin-btn {
+  background-color: red !important;
+  border: none;
+}
+
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: white;
+  padding: 2rem;
+  margin-top: 40px;
+}
+
+.hero-content h2 {
+  word-spacing: 10px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 50px;
+  margin-top: 50px;
+  font-weight: bold;
+  color: hwb(192 95% 3%);
+}
+
+.hero-content p {
+  color: hwb(192 95% 3%);
+  font-size: 20px;
+  margin-top: 10px;
+}
+
+
+.email-wrapper {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+input {
+  background-color: rgba(26, 30, 53, 0.133) !important;
+  color: rgba(14, 178, 178, 0.241) !important;
+}
+
+.form-floating {
+  width: 300px;
+}
+
+.start-btn {
+  height: 58px;
+  padding: 0 1.5rem;
+  background-color: red !important;
+  border: none;
+}
+
+
+.more,
+.trends {
+  margin-top: 15px;
+}
+.trends{
+ top: 15px; 
+}
+
+
+.content-wrapper {
+  margin: 0 100px;
+}
+
+
+.images {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  flex-direction: row !important;
+  gap: 20px !important;
+  margin-top: 30px;
+}
+
+.movie img {
+  width: 200px;
+  height: 230px;
+  border-radius: 5px;
+  transition: transform 0.3s ease;
+}
+
+.movie:hover {
+  transform: scale(1.1);
+}
+
+
+.main-container {
+  display: flex;
+  gap: 10px;
+  margin-top: 40px;
+}
+
+.box {
+  background: linear-gradient(to bottom right, #141e30, #243b55); 
+  color: white;
+  padding: 30px;
+  flex: 1;
+  border-radius: 20px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.box:hover {
+  transform: translateY(-5px);
+}
+
+
+body {
+  background-color: black;
+  color: white;
+  margin: 0;
+  padding: 0;
+}
+
+.faq-section {
+  background-color: black;
+  width: 100%;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+
+.faq-section h3 {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem; /* reduces the space below the heading */
+  padding-left: 1rem;
+}
+
+.accordion-button::after {
+  filter: invert(1);
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: #303030;
+}
+
+.accordion-body {
+  background-color: #303030;
+  color: white;
+  border-radius: 0;
+  padding: 1rem 1.25rem;
+}
+
+.accordion-button {
+  font-size: 1.2rem;
+  font-weight: 500;
+  padding: 0.75rem 1.25rem; 
+  border: none;
+  box-shadow: none;
+  border-radius: 0;
+  border-bottom: 1px solid #333 !important;
+}
+
+.accordion-button:focus {
+  box-shadow: none;
+  border: none;
+}
+
+.accordion-item {
+  margin: 0;
+  border: none;
+}
+
+
+.free {
+    margin-bottom: 40px;
+    color:white;
+}
+.footer{
+  display: flex;
+  gap: 10px;
+  margin-top: 20px; 
+}
+.footer-container{
+  display: flex;
+  gap: 200px;
+  position: absolute;
+  left: 50px;
+}
+.netflix-footer{
+  font-size: 15px;
+}
+.navbar{
+  margin-top: 150px;
+  margin-left: 50px;
+}
+.copyright
+{
+  margin-top: 40px;
+  margin-left: 50px;
+  padding-bottom: 120px;
+}
